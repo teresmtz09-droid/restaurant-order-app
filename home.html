@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - EPI Digital School</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .menu-section h2 {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin: 2rem 0 1.5rem;
+            border-bottom: 3px solid var(--primary);
+            padding-bottom: 0.5rem;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .menu-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.2);
+        }
+
+        .menu-image {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+        }
+
+        .menu-content {
+            padding: 1.5rem;
+        }
+
+        .menu-name {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: var(--dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .menu-description {
+            color: #666;
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+            line-height: 1.5;
+        }
+
+        .menu-price {
+            font-size: 1.5rem;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        .cta-order {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            margin-top: 1rem;
+            transition: all 0.3s;
+            font-size: 0.9rem;
+        }
+
+        .cta-order:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-text">🍽️ EPI Digital</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="home.html" class="active">Menu</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Notre Menu</h1>
+            <p>Découvrez notre sélection délicieuse de plats</p>
+        </div>
+    </section>
+
+    <!-- Entrées -->
+    <section class="menu-section">
+        <div class="container">
+            <h2>🥗 Entrées</h2>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <div class="menu-image">🥗</div>
+                    <div class="menu-content">
+                        <div class="menu-name">Salade César</div>
+                        <div class="menu-description">Laitue fraîche, croûtons, parmesan, sauce César maison</div>
+                        <div class="menu-price">8€</div>
+                        <a href="index.html" class="cta-order">Commander</a>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <div class="menu-image">🍲</div>
+                    <div class="menu-content">
+                        <div class="menu-name">Soupe à l'Oignon</div>
+                        <div class="menu-description">Soupe gratinée traditionnelle avec croutons de pain grillé</div>
+                        <div class="menu-price">6€</div>
+                        <a href="index.html" class="cta-order">Commander</a>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <div class="menu-image">🥕</div>
+                    <div class="menu-content">
+                        <div class="menu-name">Plateau de Crudités</div>
+                        <div class="menu-description">Assortiment de légumes frais avec sauce yaourt</div>
+                        <div class="menu-price">10€</div>
+                        <a href="index.html" class="cta-order">Commander</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plats Principaux -->
+    <section class="menu-section">
+        <div class="container">
+            <h2>🍖 Plats Principaux</h2>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <div class="menu-image">🍗</div>
+                    <div class="menu-content">
+                        <div class="menu-name">Poulet Rôti</div>
+                        <div class="menu-description">Poulet fermier rôti, légumes de saison, sauce maison</div>
+                        <div class="menu-price">15€</div>
+                        <a href="index.html" class="cta-order">Commander</a>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <div class="menu-image">🥩</div>
+                    <div class="menu-content">
+                        <div class="menu-name">Steak Frites</div>
+                        <div class="menu-description">Steak de boeuf grillé, frites croustillantes, sauce béarnaise</div>
+                        <div class="menu-price">18€</div>
+                        <a href="index.html" class="cta-order">Commander</a>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <div class="menu-image">🍝</div>
+                    <div class="menu-content">
+                        <div class="menu-name">Pâtes Bolognaise</div>
+                        <div class="menu-description">Pâtes fraîches, sauce bolognaise maison, parmesan râpé</div>
+                        <div class="menu-price">12€</div>
+                        <a href="index.html" class="cta-order">Commander</a>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <div class="menu-image">🐟</div>
+                    <div class="menu-content">
+                        <div class="menu-name">Poisson Grillé</div>
+                        <div class="menu-description">Filet de poisson frais grillé, citron, légumes vapeur</div>
+                        <div class="menu-price">16€</div>
+                        <a href="index.html" class="cta-order">Commander</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Desserts -->
+    <section class="menu-section">
+        <div class="container">
+            <h2>🍰 Desserts</h2>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <div class="menu-image">🍫</div>
+                    <div class="menu-content">
+                        <div class="menu-name">Gâteau au Chocolat</div>
+                        <div class="menu-description">Gâteau fondant au chocolat noir, glaçage brillant</div>
+                        <div class="menu-price">7€</div>
+                        <a href="index.html" class="cta-order">Commander</a>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <div class="menu-image">🍮</div>
+                    <div class="menu-content">
+                        <div class="menu-name">Tiramisu</div>
+                        <div class="menu-description">Tiramisu italien traditionnel, mascarpone, cacao</div>
+                        <div class="menu-price">8€</div>
+                        <a href="index.html" class="cta-order">Commander</a>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <div class="menu-image">🍎</div>
+                    <div class="menu-content">
+                        <div class="menu-name">Salade de Fruits</div>
+                        <div class="menu-description">Assortiment de fruits frais de saison, miel</div>
+                        <div class="menu-price">5€</div>
+                        <a href="index.html" class="cta-order">Commander</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 EPI Digital School. Tous droits réservés.</p>
+        </div>
+    </footer>
+</body>
+</html>
